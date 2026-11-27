@@ -1,0 +1,31 @@
+# Ambiente virtual e caches Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Segredos e variáveis de ambiente (NUNCA versionar!)
+.env
+.env.*
+!.env.example
+
+# Ferramentas de teste, lint e notebooks
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Logs e arquivos locais de SO/IDE
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
